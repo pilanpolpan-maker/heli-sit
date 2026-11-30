@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "mcaar"
+version = "1.0.0"
+displayName = "MCA Aircraft Ride"
+description = "Makes the Minecraft Comes Alive ride button seat villagers in Immersive Aircraft (and addon) aircraft."
+
+[[mixins]]
+config = "mcaar.mixins.json"
+
+[[dependencies.mcaar]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mcaar]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mcaar]]
+modId = "mca"
+type = "required"
+versionRange = "[7.7,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mcaar]]
+modId = "immersive_aircraft"
+type = "required"
+versionRange = "[1.5,)"
+ordering = "AFTER"
+side = "BOTH"

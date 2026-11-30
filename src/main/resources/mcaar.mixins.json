@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.mcaar.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VillagerRideAircraftMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
